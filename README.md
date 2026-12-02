@@ -18,7 +18,7 @@ Downloads use the [Xet storage protocol](https://huggingface.co/docs/hub/xet/ind
 Requires [Rust](https://rustup.rs) (edition 2024, Rust 1.85+).
 
 ```bash
-git clone https://github.com/yourname/HFExport
+git clone https://github.com/zokol/HFExport
 cd HFExport
 cargo build --release
 ```
